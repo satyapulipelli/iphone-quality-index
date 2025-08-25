@@ -1,0 +1,46 @@
+﻿Main_Camera_MP,Main_Camera_Focal,Front_Camera,Front_Camera_Focal
+2 MP,None,None,None
+2 MP,None,None,None
+3 MP,None,None,None
+5 MP,f/2.8,VGA (640x480),None
+8 MP,f/2.4,0.3 MP,None
+8 MP,f/2.4,1.2 MP,None
+8 MP,f/2.4,1.2 MP,None
+8 MP,f/2.2,1.2 MP,None
+8 MP,f/2.2,1.2 MP,None
+8 MP,f/2.2,1.2 MP,None
+12 MP,f/2.2,5 MP,None
+12 MP,f/2.2,5 MP,None
+12 MP,f/2.2,1.2 MP,f/2.4
+12 MP,f/1.8,7 MP,f/2.2
+Dual 12 MP,f/1.8,7 MP,f/2.2
+12 MP,f/1.8,7 MP,f/2.2
+Dual 12 MP,f/1.8,7 MP,f/2.2
+Dual 12MP,f/1.8,7 MP,f/2.2
+Dual 12MP,f/1.8,7 MP,f/2.2
+Dual 12MP,f/1.8,7 MP,f/2.2
+Single 12MP,f/1.8,7 MP,f/2.2
+Dual 12MP,f/1.8,12 MP,f/2.2
+Triple 12MP,f/1.8,12 MP,f/2.2
+Triple 12MP,f/1.8,12 MP,f/2.2
+Single 12MP,f/1.8,7 MP,f/2.2
+Dual 12MP,f/1.6,12 MP,f/2.2
+Dual 12MP,f/1.6,12 MP,f/2.2
+Triple 12MP,f/1.6,12 MP,f/2.2
+Triple 12MP,f/1.6,12 MP,f/2.2
+Dual 12MP,f/1.6,12 MP,f/2.2
+Dual 12MP,f/1.6,12 MP,f/2.2
+Triple 12MP,f/1.5,12 MP,f/2.2
+Triple 12MP,f/1.5,12 MP,f/2.2
+Dual 12MP,f/1.5,12 MP, f/1.9
+Dual 12MP,f/1.5,12 MP, f/1.9
+48MP,f/1.8,12 MP, f/1.9
+48MP,f/1.8,12 MP, f/1.9
+Dual 48MP,f/1.6,12 MP, f/1.9
+Dual 48MP,f/1.6,12 MP, f/1.9
+Triple 48MP,f/1.78,12 MP, f/1.9
+Triple 48MP,f/1.78,12 MP, f/1.9
+48MP Fusion,f/1.6,12 MP, f/1.9
+48MP Fusion,f/1.6,12 MP, f/1.9
+48MP Fusion,f/1.6,12 MP, f/1.9
+48MP Fusion,f/1.6,12 MP, f/1.9
